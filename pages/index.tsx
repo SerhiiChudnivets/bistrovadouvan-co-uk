@@ -148,7 +148,7 @@ const styles = `
     line-height: 1.6;
   }
 
-  .container {
+  .fd2mna3s5v9u {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 1rem;
@@ -163,7 +163,7 @@ const styles = `
     border-bottom: 1px solid color-mix(in srgb, var(--secondary) 78%, #000);
   }
 
-  .header-content {
+  .lsexs8sxwdbg {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -171,7 +171,7 @@ const styles = `
     gap: 24px;
   }
   
-  .logo {
+  .ldmxkocbjmze {
     display: flex;
     align-items: center;
     gap: 0.5rem;
@@ -182,11 +182,11 @@ const styles = `
     white-space: nowrap;
   }
 
-  .logo span {
+  .ldmxkocbjmze span {
     color: var(--primary);
   }
 
-  .logo-image{
+  .yh3ehgrlu2kj{
     max-width: 180px;
     height: 45px;
     object-fit: contain;
@@ -198,17 +198,17 @@ const styles = `
     color: var(--button-bg);
   }
 
-  .logo-text {
+  .hut5a37sszak {
     color: var(--foreground);
   }
 
-  .header-buttons {
+  .vhci1y8ghut7 {
     display: flex;
     gap: 0.75rem;
   }
 
-  .burger-button,
-  .nav-close {
+  .iyq77mn5tt0q,
+  .ugljt5zaiwk7 {
     display: none;
     align-items: center;
     justify-content: center;
@@ -221,7 +221,7 @@ const styles = `
     cursor: pointer;
   }
 
-  .btn {
+  .ah9bblpcvcd5 {
     padding: 0.5rem 1.5rem;
     font-weight: 600;
     border-radius: calc(var(--radius) * 1);
@@ -231,37 +231,37 @@ const styles = `
     font-size: 0.95rem;
   }
 
-  .btn-outline {
+  .u9b9gokuim3b {
     background: transparent;
     border: 1px solid var(--primary);
     color: var(--primary);
   }
 
-  .btn-outline:hover {
+  .u9b9gokuim3b:hover {
     background: var(--primary);
     color: var(--primary-foreground);
   }
 
-  .btn-primary {
+  .t8qg1gk225j4 {
     background: var(--button-bg);
     color: var(--primary-foreground);
   }
 
-  .btn-primary:hover {
+  .t8qg1gk225j4:hover {
     opacity: 0.9;
   }
 
-  .btn-lg {
+  .mlphta81g9tn {
     padding: 1rem 2rem;
     font-size: 1.125rem;
   }
 
   /* Navigation Styles */
-  .nav-content li{
+  .fm9q7hfa58xm li{
     list-style-type: none;
   }
 
-  .nav-content {
+  .fm9q7hfa58xm {
     display: flex;
     align-items: center;
     gap: 22px;
@@ -270,11 +270,11 @@ const styles = `
     color: var(--primary);
   }
 
-  .menu-item {
+  .vscsm8tdvlkl {
     position: relative;
   }
 
-  .nav-link {
+  .k2988hn7viu9 {
     color: var(--muted-foreground);
     text-decoration: none;
     font-weight: 600;
@@ -286,20 +286,20 @@ const styles = `
     gap: 0.25rem;
   }
 
-  .nav-link:hover {
+  .k2988hn7viu9:hover {
     color: var(--foreground);
   }
 
-  .menu-arrow {
+  .vcj183nvcj8m {
     font-size: 10px;
     transition: transform 0.3s;
   }
 
-  .menu-item:hover .menu-arrow {
+  .vscsm8tdvlkl:hover .vcj183nvcj8m {
     transform: rotate(180deg);
   }
 
-  .submenu {
+  .fm4min9wmgeu {
     position: absolute;
     top: 100%;
     left: 0;
@@ -316,13 +316,13 @@ const styles = `
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
   }
 
-  .menu-item:hover .submenu {
+  .vscsm8tdvlkl:hover .fm4min9wmgeu {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
   }
 
-  .submenu a {
+  .fm4min9wmgeu a {
     display: block;
     color: var(--muted-foreground);
     text-decoration: none;
@@ -331,23 +331,23 @@ const styles = `
     white-space: nowrap;
   }
 
-  .submenu a:hover {
+  .fm4min9wmgeu a:hover {
     background: var(--accent);
     color: var(--primary);
   }
 
-  footer .nav-content {
+  footer .fm9q7hfa58xm {
     padding: 1rem 0;
     font-size: 0.875rem;
   }
 
-  footer .nav-link {
+  footer .k2988hn7viu9 {
     font-size: 0.875rem;
   }
 
 
   /* Hero Banner Styles */
-  .hero-section {
+  .tc8403cuddh3 {
     background: color-mix(in srgb, var(--secondary) 82%, #000);
     color: var(--foreground);
     padding: 52px 0;
@@ -355,12 +355,12 @@ const styles = `
     box-shadow: inset 0 -60px 60px -60px rgba(0, 0, 0, 0.25);
   }
 
-  .hero-content {
+  .fh1skg2zyjo1 {
     position: relative;
     max-width: 660px;
   }
 
-  .hero-title {
+  .m4xy1cpjpgl7 {
     font-size: 34px;
     line-height: 1.15;
     margin-bottom: 12px;
@@ -368,19 +368,19 @@ const styles = `
     font-weight: 800;
   }
 
-  .hero-title em,
-  .hero-accent {
+  .m4xy1cpjpgl7 em,
+  .e653rc7sxyam {
     color: var(--primary);
     font-style: normal;
   }
 
-  .hero-description {
+  .i0ayh56r90hd {
     color: var(--muted-foreground);
     max-width: 600px;
     font-size: 17px;
   }
 
-  .hero-facts {
+  .zi2wvsvmnpzr {
     display: flex;
     gap: 10px 26px;
     flex-wrap: wrap;
@@ -389,43 +389,43 @@ const styles = `
     color: var(--foreground);
   }
 
-  .hero-facts span {
+  .zi2wvsvmnpzr span {
     display: flex;
     align-items: center;
     gap: 8px;
   }
 
-  .hero-facts span::before {
+  .zi2wvsvmnpzr span::before {
     content: "✓";
     color: var(--primary);
     font-weight: 800;
   }
 
-  .hero-updated {
+  .f4zbkzmutfzt {
     margin-top: 18px;
     color: var(--muted-foreground);
     font-size: 16px;
     font-style: italic;
   }
 
-  .color-main-btn{
+  .r8002gnuwpdo{
      color: var(--color-main-btn);
      box-shadow: 0 0 10px var(--primary);
   }
 
   /* Reviews Section */
-  .reviews-section {
+  .zotodn9u7fy7 {
     padding: 4rem 0;
     background: var(--background);
   }
 
-  .reviews-list {
+  .nstans5d5rml {
     display: flex;
     flex-direction: column;
     gap: 10px;
   }
 
-  .review-card {
+  .lohg3lzh8fcl {
     display: grid;
     grid-template-columns: 38px 64px minmax(190px, 1fr) minmax(260px, 1.25fr) 52px 120px;
     align-items: center;
@@ -439,12 +439,12 @@ const styles = `
     text-decoration: none;
   }
 
-  .review-card:hover {
+  .lohg3lzh8fcl:hover {
     border-color: var(--primary);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
   }
 
-  .review-card-index {
+  .ufpzq3bx254d {
     font-size: 30px;
     font-weight: 800;
     color: var(--primary);
@@ -452,7 +452,7 @@ const styles = `
     text-align: center;
   }
 
-  .review-card-logo {
+  .hiu4zhb3xfha {
     width: 64px;
     height: 50px;
     border-radius: 8px;
@@ -460,7 +460,7 @@ const styles = `
     background: color-mix(in srgb, var(--primary) 18%, var(--background));
   }
 
-  .review-card-logo-placeholder {
+  .jgf1gny8leem {
     width: 64px;
     height: 50px;
     border-radius: 8px;
@@ -473,17 +473,17 @@ const styles = `
     font-weight: 800;
   }
 
-  .review-card-info {
+  .a55yin7pva3m {
     min-width: 0;
   }
 
-  .review-card-name {
+  .suvh2ncfjqzt {
     font-size: 17px;
     font-weight: 700;
     color: var(--foreground);
   }
 
-  .review-card-bonus {
+  .l3zjua65yxfg {
     min-width: 0;
     background: color-mix(in srgb, var(--primary) 18%, var(--background));
     border-radius: 8px;
@@ -493,11 +493,11 @@ const styles = `
     font-size: 15px;
   }
 
-  .review-card-bonus:empty {
+  .l3zjua65yxfg:empty {
     visibility: hidden;
   }
 
-  .review-card-score {
+  .d1g19ej6u7kv {
     width: 46px;
     height: 46px;
     border-radius: 50%;
@@ -510,53 +510,53 @@ const styles = `
     font-size: 16px;
   }
 
-  .review-card-score:empty {
+  .d1g19ej6u7kv:empty {
     visibility: hidden;
   }
 
-  .review-stars {
+  .hsnj2zksxqra {
     display: flex;
     align-items: center;
     gap: 2px;
   }
 
-  .star {
+  .nx5181127b23 {
     font-size: 1rem;
   }
 
-  .star-full {
+  .g0uilftxtimk {
     color: var(--primary);
   }
 
-  .star-half {
+  .l584293kvod3 {
     color: var(--primary);
     opacity: 0.5;
   }
 
-  .star-empty {
+  .v928fxiykfya {
     color: var(--border);
   }
 
-  .review-rating-num {
+  .epr7g92fkwms {
     display: none;
   }
 
-  .review-card-action {
+  .z1b3lm3eilm8 {
     min-width: 0;
   }
 
-  .review-card-action .btn {
+  .z1b3lm3eilm8 .ah9bblpcvcd5 {
     width: 120px;
     white-space: nowrap;
     text-align: center;
   }
 
-  .review-card-action:empty {
+  .z1b3lm3eilm8:empty {
     visibility: hidden;
   }
 
   @media (max-width: 768px) {
-    .review-card {
+    .lohg3lzh8fcl {
       grid-template-columns: 32px 50px minmax(0, 1fr) 42px;
       grid-template-areas:
         "index logo info score"
@@ -565,37 +565,37 @@ const styles = `
       gap: 10px 14px;
       padding: 14px 16px;
     }
-    .review-card-index {
+    .ufpzq3bx254d {
       grid-area: index;
       font-size: 24px;
       width: auto;
     }
-    .review-card-logo,
-    .review-card-logo-placeholder {
+    .hiu4zhb3xfha,
+    .jgf1gny8leem {
       grid-area: logo;
       width: 50px;
       height: 42px;
       font-size: 14px;
     }
-    .review-card-info {
+    .a55yin7pva3m {
       grid-area: info;
       min-width: 0;
     }
-    .review-card-score {
+    .d1g19ej6u7kv {
       grid-area: score;
       width: 42px;
       height: 42px;
       font-size: 15px;
     }
-    .review-card-bonus {
+    .l3zjua65yxfg {
       grid-area: bonus;
       min-width: 0;
     }
-    .review-card-action {
+    .z1b3lm3eilm8 {
       grid-area: action;
       width: 100%;
     }
-    .review-card-action .btn {
+    .z1b3lm3eilm8 .ah9bblpcvcd5 {
       display: block;
       text-align: center;
       width: 100%;
@@ -604,12 +604,12 @@ const styles = `
   }
 
   /* Custom Content Section */
-  .content-section {
+  .tippug184fbt {
     padding: 2rem 0;
     background: var(--background);
   }
 
-  .content-wrapper {
+  .yil9coesvu5u {
     max-width: 56rem;
     margin: 0 auto;
     color: var(--foreground);
@@ -617,18 +617,18 @@ const styles = `
     font-size: 1.125rem;
   }
 
-  .content-wrapper h1, .content-wrapper h2, .content-wrapper h3, .content-wrapper h4 {
+  .yil9coesvu5u h1, .yil9coesvu5u h2, .yil9coesvu5u h3, .yil9coesvu5u h4 {
     color: var(--primary);
     margin: 2rem 0 1rem;
     font-weight: 700;
     text-align: center;
   }
 
-  .content-wrapper h1 { font-size: 2.5rem; }
-  .content-wrapper h2 { font-size: 2rem; }
-  .content-wrapper h3 { font-size: 1.5rem; }
+  .yil9coesvu5u h1 { font-size: 2.5rem; }
+  .yil9coesvu5u h2 { font-size: 2rem; }
+  .yil9coesvu5u h3 { font-size: 1.5rem; }
 
-  .content-wrapper p {
+  .yil9coesvu5u p {
     margin-bottom: 1.5rem;
     color: var(--muted-foreground);
     line-height: 1.75rem;
@@ -636,20 +636,20 @@ const styles = `
     font-weight: 200;
   }
 
-  .content-wrapper li p {
+  .yil9coesvu5u li p {
     margin-bottom: 0;
   }
 
-  .content-wrapper a {
+  .yil9coesvu5u a {
     color: var(--button-bg);
     text-decoration: underline;
   }
 
-  .content-wrapper a:hover {
+  .yil9coesvu5u a:hover {
     opacity: 0.8;
   }
 
-  .content-wrapper img {
+  .yil9coesvu5u img {
     display: block;
     max-width: 100%;
     height: auto;
@@ -657,13 +657,13 @@ const styles = `
     border-radius: 0.5rem;
   }
 
-  .content-wrapper ul {
+  .yil9coesvu5u ul {
     margin: 1.5rem 0;
     padding-left: 2rem;
     color: var(--muted-foreground);
   }
 
-  .content-wrapper ol {
+  .yil9coesvu5u ol {
     counter-reset: content-step;
     list-style: none;
     max-width: 720px;
@@ -672,18 +672,18 @@ const styles = `
     color: var(--muted-foreground);
   }
 
-  .content-wrapper ol li {
+  .yil9coesvu5u ol li {
     counter-increment: content-step;
     position: relative;
     padding: 12px 0 12px 46px;
     border-bottom: 1px solid var(--border);
   }
 
-  .content-wrapper ol li:last-child {
+  .yil9coesvu5u ol li:last-child {
     border-bottom: none;
   }
 
-  .content-wrapper ol li::before {
+  .yil9coesvu5u ol li::before {
     content: counter(content-step);
     position: absolute;
     left: 0;
@@ -698,13 +698,13 @@ const styles = `
     place-items: center;
   }
 
-  .content-wrapper ol li strong,
-  .content-wrapper ol li b {
+  .yil9coesvu5u ol li strong,
+  .yil9coesvu5u ol li b {
     display: block;
     color: var(--foreground);
   }
 
-  .content-wrapper .table-scroll {
+  .yil9coesvu5u .table-scroll {
     width: 100%;
     margin: 1.5rem 0;
     overflow-x: auto;
@@ -712,7 +712,7 @@ const styles = `
     border-radius: 10px;
   }
 
-  .content-wrapper table {
+  .yil9coesvu5u table {
     width: 100%;
     min-width: 640px;
     border-collapse: collapse;
@@ -720,7 +720,7 @@ const styles = `
     overflow: hidden;
   }
 
-  .content-wrapper thead th {
+  .yil9coesvu5u thead th {
     background: var(--secondary);
     color: var(--primary);
     text-align: left;
@@ -732,7 +732,7 @@ const styles = `
     padding: 13px 16px;
   }
 
-  .content-wrapper tbody td {
+  .yil9coesvu5u tbody td {
     color: var(--muted-foreground);
     font-size: 0.9rem;
     line-height: 1.45;
@@ -740,61 +740,61 @@ const styles = `
     vertical-align: top;
   }
 
-  .content-wrapper th,
-  .content-wrapper td {
+  .yil9coesvu5u th,
+  .yil9coesvu5u td {
     border-bottom: 1px solid var(--border);
     border-right: 1px solid var(--border);
   }
 
-  .content-wrapper th:last-child,
-  .content-wrapper td:last-child {
+  .yil9coesvu5u th:last-child,
+  .yil9coesvu5u td:last-child {
     border-right: none;
   }
 
-  .content-wrapper tr:last-child td {
+  .yil9coesvu5u tr:last-child td {
     border-bottom: none;
   }
 
-  .content-wrapper td b,
-  .content-wrapper td strong {
+  .yil9coesvu5u td b,
+  .yil9coesvu5u td strong {
     color: var(--foreground);
   }
 
  
 
-  .content-wrapper li {
+  .yil9coesvu5u li {
     margin-bottom: 0.5rem;
   }
 
-  .content-wrapper blockquote {
+  .yil9coesvu5u blockquote {
     border-left: 4px solid var(--primary);
     padding-left: 1.5rem;
     margin: 1.5rem 0;
     font-style: italic;
     color: var(--muted-foreground);
   }
-  .faq-section {
+  .vyly91kkdix9 {
     padding: 0 0 4rem 0;
     background: var(--background);
   }
-  .faq-section .content-wrapper{
+  .vyly91kkdix9 .yil9coesvu5u{
     line-height: unset;
   } 
   
-  .faq-title {
+  .z3pgmnm92dmu {
     font-size: 2rem;
     font-weight: 700;
     color: var(--primary);
     text-align: center;
   }
   
-  .faq-list {
+  .iezxce7pljbz {
     display: flex;
     flex-direction: column;
     gap: 10px;
   }
   
-  .faq-item {
+  .b346o2hzvig1 {
     background: var(--card);
     border: 1px solid var(--border);
     border-left: 4px solid var(--primary);
@@ -803,7 +803,7 @@ const styles = `
     overflow: hidden;
   }
   
-  .faq-question {
+  .dl9cj45nrilu {
     font-size: 1rem;
     font-weight: 600;
     color: var(--foreground);
@@ -816,11 +816,11 @@ const styles = `
     transition: color 0.2s ease;
   }
   
-  .faq-question:hover {
+  .dl9cj45nrilu:hover {
     color: var(--primary);
   }
   
-  .faq-answer {
+  .qs9qpz6f5bb8 {
     padding: 0 18px;
     color: var(--muted-foreground);
     line-height: 1.6;
@@ -832,13 +832,13 @@ const styles = `
     max-height: 1000px; 
   }
   
-  .faq-answer.open {
+  .qs9qpz6f5bb8.v0lxwyxj1y6l {
     height: auto;
     opacity: 1;
     padding-bottom: 16px;
   }
   
-  .faq-toggle-icon {
+  .eb4aslw984se {
     display: flex;
     margin-left: 1rem;
     color: var(--primary);
@@ -848,7 +848,7 @@ const styles = `
   
   
   
-  .faq-toggle-icon.open {
+  .eb4aslw984se.v0lxwyxj1y6l {
     transform: rotate(90deg); 
   }
 
@@ -861,12 +861,12 @@ const styles = `
     margin-top: 20px;
   }
 
-  .footer-content {
+  .hdxbbqqkb5o8 {
     display: flex;
     flex-direction: column;
   }
 
-  .footer-top {
+  .nhqdt205swjh {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -874,7 +874,7 @@ const styles = `
     gap: 24px;
   }
 
-  .footer-links {
+  .dbm7hncx7g09 {
     display: flex;
     align-items: center;
     justify-content: flex-end;
@@ -882,23 +882,23 @@ const styles = `
     flex-wrap: wrap;
   }
 
-  .footer-link {
+  .mnx2vaf0gg8p {
     color: var(--muted-foreground);
     text-decoration: none;
     font-size: 0.875rem;
     transition: color 0.3s;
   }
 
-  .footer-link:hover {
+  .mnx2vaf0gg8p:hover {
     color: var(--foreground);
   }
   
-  .footer-menu-item {
+  .gy9wpritbc0v {
     position: relative;
     list-style-type: none;
   }
 
-  .footer-submenu {
+  .dd16w9uztikq {
     position: absolute;
     top: 100%;
     left: 0;
@@ -915,13 +915,13 @@ const styles = `
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
   }
 
-  .footer-menu-item:hover .footer-submenu {
+  .gy9wpritbc0v:hover .dd16w9uztikq {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
   }
 
-  .footer-submenu a {
+  .dd16w9uztikq a {
     display: block;
     color: var(--muted-foreground);
     text-decoration: none;
@@ -930,19 +930,19 @@ const styles = `
     white-space: nowrap;
   }
 
-  .footer-submenu a:hover {
+  .dd16w9uztikq a:hover {
     background: var(--accent);
     color: var(--primary);
   }
 
-  .footer-bottom {
+  .tha1cwqr0eal {
     margin-top: 22px;
     padding-top: 18px;
     border-top: 1px solid color-mix(in srgb, var(--foreground) 20%, transparent);
     text-align: center;
   }
 
-  .footer-copyright {
+  .q02ziuc4ay17 {
     color: var(--muted-foreground);
     font-size: 0.875rem;
   }
@@ -960,7 +960,7 @@ const styles = `
       z-index: 20;
     }
 
-    .header-content {
+    .lsexs8sxwdbg {
       height: auto;
       flex-direction: column;
       gap: 10px;
@@ -968,7 +968,7 @@ const styles = `
       padding-bottom: 12px;
     }
 
-    .nav-content {
+    .fm9q7hfa58xm {
       margin-left: 0;
       gap: 16px 18px;
       flex-wrap: wrap;
@@ -978,11 +978,11 @@ const styles = `
       z-index: 1;
     }
 
-    .nav-link {
+    .k2988hn7viu9 {
       font-size: 15px;
     }
 
-    .submenu {
+    .fm4min9wmgeu {
       position: static;
       min-width: 0;
       margin-top: 0.5rem;
@@ -996,42 +996,42 @@ const styles = `
       transform: none;
     }
 
-    .hero-title {
+    .m4xy1cpjpgl7 {
       font-size: 25px;
     }
 
-    .hero-section {
+    .tc8403cuddh3 {
       padding: 38px 0;
     }
-    .content-wrapper .table-scroll {
+    .yil9coesvu5u .table-scroll {
       margin: 1.25rem 0;
     }
 
-    .content-wrapper table {
+    .yil9coesvu5u table {
       min-width: 620px;
       text-align: left;
     }
 
-    .header-buttons .btn {
+    .vhci1y8ghut7 .ah9bblpcvcd5 {
       padding: 0.375rem 1rem;
       font-size: 0.875rem;
     }
 
-    .content-wrapper {
+    .yil9coesvu5u {
       font-size: 1rem;
     }
 
-    .content-wrapper img {
+    .yil9coesvu5u img {
       float: none !important;
       margin: 1.25rem auto !important;
       max-width: 100%;
       height: auto;
     }
 
-    .faq-list, .section-title{
+    .iezxce7pljbz, .lm5bhmh4pnsz{
       width: 100%;
     }
-    .faq-section .container{
+    .vyly91kkdix9 .fd2mna3s5v9u{
       flex-direction: column;
     }
   }
@@ -1220,15 +1220,15 @@ export default function TupchiyTemplate() {
     const hasHalf = num - full >= 0.3
     const empty = 5 - full - (hasHalf ? 1 : 0)
     return (
-      <div className="review-stars">
+      <div className="hsnj2zksxqra">
         {Array.from({ length: full }).map((_, i) => (
-          <span key={`f${i}`} className="star star-full">★</span>
+          <span key={`f${i}`} className="nx5181127b23 g0uilftxtimk">★</span>
         ))}
-        {hasHalf && <span className="star star-half">★</span>}
+        {hasHalf && <span className="nx5181127b23 l584293kvod3">★</span>}
         {Array.from({ length: empty }).map((_, i) => (
-          <span key={`e${i}`} className="star star-empty">★</span>
+          <span key={`e${i}`} className="nx5181127b23 v928fxiykfya">★</span>
         ))}
-        <span className="review-rating-num">{num.toFixed(1)}</span>
+        <span className="epr7g92fkwms">{num.toFixed(1)}</span>
       </div>
     )
   }
@@ -1296,11 +1296,11 @@ export default function TupchiyTemplate() {
       <div>
         {/* Header */}
         <header>
-          <div className="container">
-            <div className="header-content">
-              <a href={normalizeUrl(urlSite)} className="logo">
+          <div className="fd2mna3s5v9u">
+            <div className="lsexs8sxwdbg">
+              <a href={normalizeUrl(urlSite)} className="ldmxkocbjmze">
                 {logoUrl ? (
-                    <img src={logoUrl} alt={siteName} className="logo-image"/>
+                    <img src={logoUrl} alt={siteName} className="yh3ehgrlu2kj"/>
                 ) : (
                     <>
                       {siteName}<span>.</span>
@@ -1308,21 +1308,21 @@ export default function TupchiyTemplate() {
                 )}
               </a>
               <nav>
-                <ul className="nav-content">
+                <ul className="fm9q7hfa58xm">
                   {data.header_menu && data.header_menu.length > 0 ? (
                       data.header_menu.map((item, index) => (
-                          <li key={item.id || index} className="menu-item">
+                          <li key={item.id || index} className="vscsm8tdvlkl">
                             <a
                                 href={item.link && item.link.trim() ? item.link : redirectLink}
-                                className="nav-link"
+                                className="k2988hn7viu9"
                             >
                               {item.label}
                               {item.submenu && item.submenu.length > 0 && (
-                                  <span className="menu-arrow">▼</span>
+                                  <span className="vcj183nvcj8m">▼</span>
                               )}
                             </a>
                             {item.submenu && item.submenu.length > 0 && (
-                                <div className="submenu">
+                                <div className="fm4min9wmgeu">
                                   {item.submenu.map((subitem, subindex) => (
                                       <a
                                           key={subitem.id || subindex}
@@ -1337,9 +1337,9 @@ export default function TupchiyTemplate() {
                       ))
                   ) : (
                       <>
-                        <li><a href="#reviews" className="nav-link">Casinos</a></li>
+                        <li><a href="#reviews" className="k2988hn7viu9">Casinos</a></li>
 
-                        <li><a href="#faq" className="nav-link">FAQ</a></li>
+                        <li><a href="#faq" className="k2988hn7viu9">FAQ</a></li>
                       </>
                   )}
                 </ul>
@@ -1352,22 +1352,22 @@ export default function TupchiyTemplate() {
 
 
         {/* Hero Banner */}
-        <section id="home" className="hero-section">
-          <div className="container">
-            <div className="hero-content">
-              <h1 className="hero-title">
-                <span className="hero-accent">{heroTitle}</span>
+        <section id="home" className="tc8403cuddh3">
+          <div className="fd2mna3s5v9u">
+            <div className="fh1skg2zyjo1">
+              <h1 className="m4xy1cpjpgl7">
+                <span className="e653rc7sxyam">{heroTitle}</span>
               </h1>
-              <p className="hero-description">
+              <p className="i0ayh56r90hd">
                 {data.tagline || 'Start your winning journey today with the best welcome offer in online gaming!'}
               </p>
-              <div className="hero-facts">
+              <div className="zi2wvsvmnpzr">
                 <span>Only licensed sites</span>
                 <span>Payouts from 10 minutes</span>
                 <span>Updated weekly</span>
               </div>
               {lastDeployDate && (
-                <p className="hero-updated">Last updated on {lastDeployDate}</p>
+                <p className="f4zbkzmutfzt">Last updated on {lastDeployDate}</p>
               )}
             </div>
           </div>
@@ -1375,10 +1375,10 @@ export default function TupchiyTemplate() {
 
         {/* Reviews Section */}
         {reviews.length > 0 && (
-            <section id="reviews" className="reviews-section">
-              <div className="container">
-                <h2 className="section-title">Casino Reviews</h2>
-                <div className="reviews-list">
+            <section id="reviews" className="zotodn9u7fy7">
+              <div className="fd2mna3s5v9u">
+                <h2 className="lm5bhmh4pnsz">Casino Reviews</h2>
+                <div className="nstans5d5rml">
                   {reviews.map((review, index) => {
                     const logoUrl = getReviewLogoUrl(review.logo)
                     const ratingText = formatReviewRating(review.rating)
@@ -1392,22 +1392,22 @@ export default function TupchiyTemplate() {
                       },
                     } : {}
                     return (
-                      <ReviewCardTag key={index} className="review-card" {...reviewCardProps}>
-                        <div className="review-card-index">{index + 1}</div>
+                      <ReviewCardTag key={index} className="lohg3lzh8fcl" {...reviewCardProps}>
+                        <div className="ufpzq3bx254d">{index + 1}</div>
                         {logoUrl ? (
-                          <img src={logoUrl} alt={review.name || `Casino ${index + 1}`} className="review-card-logo" />
+                          <img src={logoUrl} alt={review.name || `Casino ${index + 1}`} className="hiu4zhb3xfha" />
                         ) : (
-                          <div className="review-card-logo-placeholder">🎰</div>
+                          <div className="jgf1gny8leem">🎰</div>
                         )}
-                        <div className="review-card-info">
-                          <div className="review-card-name">{review.name || `Casino ${index + 1}`}</div>
+                        <div className="a55yin7pva3m">
+                          <div className="suvh2ncfjqzt">{review.name || `Casino ${index + 1}`}</div>
                           {review.rating && renderStars(review.rating)}
                         </div>
-                        <div className="review-card-bonus">{review.bonus || ''}</div>
-                        <div className="review-card-score">{ratingText}</div>
-                        <div className="review-card-action">
+                        <div className="l3zjua65yxfg">{review.bonus || ''}</div>
+                        <div className="d1g19ej6u7kv">{ratingText}</div>
+                        <div className="z1b3lm3eilm8">
                           {review.link && (
-                            <span className="btn btn-primary">
+                            <span className="ah9bblpcvcd5 t8qg1gk225j4">
                               {getBonusBtn}
                             </span>
                           )}
@@ -1422,20 +1422,20 @@ export default function TupchiyTemplate() {
 
         {/* Custom Content Section */}
         {processedContent && (
-          <section className="content-section">
-            <div className="container">
-              <div className="content-wrapper" dangerouslySetInnerHTML={{ __html: processedContent }} />
+          <section className="tippug184fbt">
+            <div className="fd2mna3s5v9u">
+              <div className="yil9coesvu5u" dangerouslySetInnerHTML={{ __html: processedContent }} />
             </div>
           </section>
         )}
 
         {/* FAQ */}
         {faqs.length > 0 && (
-            <section id="faq" className="faq-section">
-              <div className="container">
-                <div className="content-wrapper">
-                  <h2 className="faq-title">{faqTitle}</h2>
-                  <div className="faq-list">
+            <section id="faq" className="vyly91kkdix9">
+              <div className="fd2mna3s5v9u">
+                <div className="yil9coesvu5u">
+                  <h2 className="z3pgmnm92dmu">{faqTitle}</h2>
+                  <div className="iezxce7pljbz">
                     {faqs.map((item, index) => {
                       const [isOpen, setIsOpen] = useState(false);
                       const toggleAnswer = () => {
@@ -1443,14 +1443,14 @@ export default function TupchiyTemplate() {
                       };
 
                       return (
-                          <div key={item.id || index} className="faq-item">
-                            <div className="faq-question" onClick={toggleAnswer}>
+                          <div key={item.id || index} className="b346o2hzvig1">
+                            <div className="dl9cj45nrilu" onClick={toggleAnswer}>
                               {item.question}
-                              <span className={`faq-toggle-icon ${isOpen ? 'open' : ''}`}>
+                              <span className={`eb4aslw984se ${isOpen ? 'v0lxwyxj1y6l' : ''}`}>
                                 ▸
                               </span>
                             </div>
-                            <div className={`faq-answer ${isOpen ? 'open' : ''}`}>{item.answer}</div>
+                            <div className={`qs9qpz6f5bb8 ${isOpen ? 'v0lxwyxj1y6l' : ''}`}>{item.answer}</div>
                           </div>
                       );
                     })}
@@ -1462,12 +1462,12 @@ export default function TupchiyTemplate() {
 
         {/* Footer */}
         <footer>
-          <div className="container">
-            <div className="footer-content">
-              <div className="footer-top">
-                <a href={normalizeUrl(urlSite)} className="logo">
+          <div className="fd2mna3s5v9u">
+            <div className="hdxbbqqkb5o8">
+              <div className="nhqdt205swjh">
+                <a href={normalizeUrl(urlSite)} className="ldmxkocbjmze">
                   {logoUrl ? (
-                      <img src={logoUrl} alt={siteName} className="logo-image"/>
+                      <img src={logoUrl} alt={siteName} className="yh3ehgrlu2kj"/>
                   ) : (
                       <>
                         {siteName}<span>.</span>
@@ -1475,18 +1475,18 @@ export default function TupchiyTemplate() {
                   )}
                 </a>
 
-                <nav className="footer-links" aria-label="Footer navigation">
+                <nav className="dbm7hncx7g09" aria-label="Footer navigation">
                   {data.footer_menu && data.footer_menu.length > 0 ? (
                       data.footer_menu.map((item, index) => (
-                          <div key={item.id || index} className="footer-menu-item">
+                          <div key={item.id || index} className="gy9wpritbc0v">
                             <a
                                 href={item.link && item.link.trim() ? item.link : redirectLink}
-                                className="footer-link"
+                                className="mnx2vaf0gg8p"
                             >
                               {item.label}
                             </a>
                             {item.submenu && item.submenu.length > 0 && (
-                                <div className="footer-submenu">
+                                <div className="dd16w9uztikq">
                                   {item.submenu.map((subitem, subindex) => (
                                       <a
                                           key={subitem.id || subindex}
@@ -1501,17 +1501,17 @@ export default function TupchiyTemplate() {
                       ))
                   ) : (
                       <>
-                        <a href="#reviews" className="footer-link">Casinos</a>
-                        <a href="#compare" className="footer-link">Table</a>
-                        <a href="#how" className="footer-link">How to Start</a>
-                        <a href="#faq" className="footer-link">FAQ</a>
+                        <a href="#reviews" className="mnx2vaf0gg8p">Casinos</a>
+                        <a href="#compare" className="mnx2vaf0gg8p">Table</a>
+                        <a href="#how" className="mnx2vaf0gg8p">How to Start</a>
+                        <a href="#faq" className="mnx2vaf0gg8p">FAQ</a>
                       </>
                   )}
                 </nav>
               </div>
 
-              <div className="footer-bottom">
-                <p className="footer-copyright">
+              <div className="tha1cwqr0eal">
+                <p className="q02ziuc4ay17">
                   {data.footer_text ||
                       `© ${year}. All rights reserved. ${siteName} Casino.`}
                 </p>

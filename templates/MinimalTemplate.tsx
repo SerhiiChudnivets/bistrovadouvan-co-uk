@@ -125,141 +125,141 @@ const styles = `
     line-height: 1.6;
   }
 
-  .container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+  .fd2mna3s5v9u { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
 
   header {
     position: sticky; top: 0; z-index: 50;
     background: var(--secondary); backdrop-filter: blur(12px);
   }
 
-  .header-content {
+  .lsexs8sxwdbg {
     display: flex; align-items: center; justify-content: space-between; padding: 1rem 0;
   }
 
-  .logo { display: flex; align-items: center; gap: 0.5rem; }
-  .logo-image { width: 100%; height: 45px; object-fit: contain; }
-  .logo-text { font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
-  .header-buttons { display: flex; gap: 0.75rem; }
+  .ldmxkocbjmze { display: flex; align-items: center; gap: 0.5rem; }
+  .yh3ehgrlu2kj { width: 100%; height: 45px; object-fit: contain; }
+  .hut5a37sszak { font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
+  .vhci1y8ghut7 { display: flex; gap: 0.75rem; }
 
-  .burger-button,
-  .nav-close {
+  .iyq77mn5tt0q,
+  .ugljt5zaiwk7 {
     display: none; align-items: center; justify-content: center;
     width: 2.5rem; height: 2.5rem; border: 1px solid var(--border);
     border-radius: 0.5rem; background: transparent; color: var(--foreground); cursor: pointer;
   }
 
-  .btn {
+  .ah9bblpcvcd5 {
     padding: 0.5rem 1.5rem; font-weight: 600; border-radius: calc(var(--radius) * 1);
     cursor: pointer; transition: all 0.3s; border: none; font-size: 0.95rem;
   }
-  .btn-outline { background: transparent; border: 1px solid var(--primary); color: var(--primary); }
-  .btn-outline:hover { background: var(--primary); color: var(--primary-foreground); }
-  .btn-primary { background: var(--button-bg); color: var(--primary-foreground); }
-  .btn-primary:hover { opacity: 0.9; }
-  .btn-lg { padding: 1rem 2rem; font-size: 1.125rem; }
-  .btn-hero { background: var(--cta-bg); box-shadow: 0 0 30px hsla(var(--button-bg), 0.4); }
-  .bonus-popup .color-main-btn { background: var(--cta-bg); }
-  .color-main-btn { color: var(--color-main-btn); box-shadow: 0 0 10px var(--primary); }
+  .u9b9gokuim3b { background: transparent; border: 1px solid var(--primary); color: var(--primary); }
+  .u9b9gokuim3b:hover { background: var(--primary); color: var(--primary-foreground); }
+  .t8qg1gk225j4 { background: var(--button-bg); color: var(--primary-foreground); }
+  .t8qg1gk225j4:hover { opacity: 0.9; }
+  .mlphta81g9tn { padding: 1rem 2rem; font-size: 1.125rem; }
+  .awseo206d1tq { background: var(--cta-bg); box-shadow: 0 0 30px hsla(var(--button-bg), 0.4); }
+  .vikyojtz3xpe .r8002gnuwpdo { background: var(--cta-bg); }
+  .r8002gnuwpdo { color: var(--color-main-btn); box-shadow: 0 0 10px var(--primary); }
 
-  .nav-content {
+  .fm9q7hfa58xm {
     display: flex; align-items: center; justify-content: center; gap: 2rem;
     overflow-x: auto; color: var(--primary);
   }
-  .nav-content li { list-style-type: none; }
-  .menu-item { position: relative; }
-  .nav-link {
+  .fm9q7hfa58xm li { list-style-type: none; }
+  .vscsm8tdvlkl { position: relative; }
+  .k2988hn7viu9 {
     color: var(--muted-foreground); text-decoration: none; font-weight: 500;
     white-space: nowrap; transition: color 0.3s; display: flex; align-items: center; gap: 0.25rem;
   }
-  .nav-link:hover { color: var(--primary); }
-  .menu-arrow { font-size: 10px; transition: transform 0.3s; }
-  .menu-item:hover .menu-arrow { transform: rotate(180deg); }
-  .submenu {
+  .k2988hn7viu9:hover { color: var(--primary); }
+  .vcj183nvcj8m { font-size: 10px; transition: transform 0.3s; }
+  .vscsm8tdvlkl:hover .vcj183nvcj8m { transform: rotate(180deg); }
+  .fm4min9wmgeu {
     position: absolute; top: 100%; left: 0; background: var(--secondary);
     border: 1px solid var(--border); border-radius: 8px; padding: 0.5rem 0;
     min-width: 200px; z-index: 1000; opacity: 0; visibility: hidden;
     transform: translateY(-10px); transition: all 0.3s ease;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
   }
-  .menu-item:hover .submenu { opacity: 1; visibility: visible; transform: translateY(0); }
-  .submenu a {
+  .vscsm8tdvlkl:hover .fm4min9wmgeu { opacity: 1; visibility: visible; transform: translateY(0); }
+  .fm4min9wmgeu a {
     display: block; color: var(--muted-foreground); text-decoration: none;
     padding: 0.5rem 1rem; transition: all 0.3s; white-space: nowrap;
   }
-  .submenu a:hover { background: var(--background); color: var(--primary); }
+  .fm4min9wmgeu a:hover { background: var(--background); color: var(--primary); }
 
-  .hero-section {
+  .tc8403cuddh3 {
     position: relative; width: 100%; height: auto; overflow: hidden;
     padding: 5rem; background-size: cover; background-position: center center;
   }
-  .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .hero-overlay { position: absolute; inset: 0; }
-  .header__gradient {
+  .k4ej99449k6w { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .kd3y9mnv514w { position: absolute; inset: 0; }
+  .uj8rm693b1ft {
     position: absolute; background: linear-gradient(180deg, rgba(25, 25, 25, 0.00) 0%, #191919 100%);
     height: 30px; width: 100%; bottom: -1px; left: 0; z-index: 1;
   }
-  .hero-content {
+  .fh1skg2zyjo1 {
     position: relative; height: 100%; display: flex; flex-direction: column;
     justify-content: center; max-width: 40rem;
   }
-  .hero-badge {
+  .v847mcoorzhq {
     display: inline-block; background: color-mix(in srgb, var(--primary) 40%, transparent);
     color: var(--muted-foreground); padding: 0.25rem 1rem; border-radius: 9999px;
     font-size: 0.875rem; font-weight: 600; margin-bottom: 1rem; width: fit-content;
   }
-  .hero-background {
+  .fbyp6569cn6h {
     background: #00000070; padding: 1.5rem; border-radius: 1rem; margin-bottom: 1rem;
   }
-  .hero-title {
+  .m4xy1cpjpgl7 {
     font-size: 3.5rem; font-weight: 700; color: var(--primary);
     margin-bottom: 1rem; line-height: 1.1;
   }
-  .hero-subtitle { font-size: 1.25rem; color: var(--primary); margin-bottom: 0.5rem; }
-  .hero-description { color: var(--muted-foreground); margin-bottom: 2rem; }
+  .ha6fjmxpowzi { font-size: 1.25rem; color: var(--primary); margin-bottom: 0.5rem; }
+  .i0ayh56r90hd { color: var(--muted-foreground); margin-bottom: 2rem; }
 
-  .content-section { padding: 2rem 0; background: var(--background); }
-  .content-wrapper {
+  .tippug184fbt { padding: 2rem 0; background: var(--background); }
+  .yil9coesvu5u {
     max-width: 56rem; margin: 0 auto; color: var(--foreground);
     line-height: 1.8; font-size: 1.125rem;
   }
-  .content-wrapper h1, .content-wrapper h2, .content-wrapper h3, .content-wrapper h4 {
+  .yil9coesvu5u h1, .yil9coesvu5u h2, .yil9coesvu5u h3, .yil9coesvu5u h4 {
     color: var(--primary); margin: 2rem 0 1rem; font-weight: 700; text-align: center;
   }
-  .content-wrapper h1 { font-size: 2.5rem; }
-  .content-wrapper h2 { font-size: 2rem; }
-  .content-wrapper h3 { font-size: 1.5rem; }
-  .content-wrapper p {
+  .yil9coesvu5u h1 { font-size: 2.5rem; }
+  .yil9coesvu5u h2 { font-size: 2rem; }
+  .yil9coesvu5u h3 { font-size: 1.5rem; }
+  .yil9coesvu5u p {
     margin-bottom: 1.5rem; color: var(--muted-foreground);
     line-height: 1.75rem; font-size: 1.125rem; font-weight: 200;
   }
-  .content-wrapper a { color: var(--button-bg); text-decoration: underline; }
-  .content-wrapper a:hover { opacity: 0.8; }
-  .content-wrapper img {
+  .yil9coesvu5u a { color: var(--button-bg); text-decoration: underline; }
+  .yil9coesvu5u a:hover { opacity: 0.8; }
+  .yil9coesvu5u img {
     display: block; max-width: 100%; height: auto; object-fit: contain; border-radius: 0.5rem;
   }
-  .content-wrapper ul, .content-wrapper ol {
+  .yil9coesvu5u ul, .yil9coesvu5u ol {
     margin: 1.5rem 0; padding-left: 2rem; color: var(--muted-foreground);
   }
-  .content-wrapper li { margin-bottom: 0.5rem; }
-  .content-wrapper table {
+  .yil9coesvu5u li { margin-bottom: 0.5rem; }
+  .yil9coesvu5u table {
     width: 100%; border-collapse: separate; border-spacing: 0; margin: 1.5rem 0;
     background: var(--background); border-radius: 10px; overflow: hidden;
   }
-  .content-wrapper thead th {
+  .yil9coesvu5u thead th {
     background: var(--secondary); color: var(--primary); text-align: left;
     font-weight: 700; font-size: 1rem; line-height: 1.4; padding: 1rem;
   }
-  .content-wrapper tbody td {
+  .yil9coesvu5u tbody td {
     color: var(--muted-foreground); font-size: 1.05rem; line-height: 1.45;
     padding: 0.95rem 1rem; vertical-align: top; transition: background-color 0.2s ease;
   }
-  .content-wrapper thead tr { border-bottom: 1px solid var(--border); }
-  .content-wrapper tbody tr:not(:last-child) td { border-bottom: 1px solid var(--border); }
-  .content-wrapper tbody tr:hover td {
+  .yil9coesvu5u thead tr { border-bottom: 1px solid var(--border); }
+  .yil9coesvu5u tbody tr:not(:last-child) td { border-bottom: 1px solid var(--border); }
+  .yil9coesvu5u tbody tr:hover td {
     background: var(--secondary); box-shadow: inset 0 0 0 9999px rgba(255, 255, 255, 0.06);
     color: var(--foreground);
   }
-  .content-wrapper blockquote {
+  .yil9coesvu5u blockquote {
     border-left: 4px solid var(--primary); padding-left: 1.5rem;
     margin: 1.5rem 0; font-style: italic; color: var(--muted-foreground);
   }
@@ -267,70 +267,70 @@ const styles = `
   footer {
     background: var(--secondary); border-top: 1px solid var(--border); padding: 2rem 0 7rem 0;
   }
-  .footer-content { display: flex; flex-direction: column; gap: 1.5rem; }
-  .footer-top {
+  .hdxbbqqkb5o8 { display: flex; flex-direction: column; gap: 1.5rem; }
+  .nhqdt205swjh {
     display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem;
   }
-  .footer-certifications { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
-  .footer-certification-link { display: flex; align-items: center; line-height: 0; transition: opacity 0.2s ease; }
-  .footer-certification-link:hover { opacity: 0.8; }
-  .footer-certification-image { display: block; max-width: 160px; max-height: 42px; object-fit: contain; }
-  .cert-item { display: flex; align-items: center; gap: 0.5rem; color: var(--muted-foreground); font-size: 0.875rem; }
-  .age-badge {
+  .reqt0eai1hks { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+  .t75ocg3q1l6i { display: flex; align-items: center; line-height: 0; transition: opacity 0.2s ease; }
+  .t75ocg3q1l6i:hover { opacity: 0.8; }
+  .mfhw7xoijfhe { display: block; max-width: 160px; max-height: 42px; object-fit: contain; }
+  .crpus6tkwn1c { display: flex; align-items: center; gap: 0.5rem; color: var(--muted-foreground); font-size: 0.875rem; }
+  .o2i7gx41dfbm {
     display: flex; align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem;
     border-radius: 50%; border: 2px solid hsl(0 84% 60%); color: hsl(0 84% 60%);
     font-weight: 700; font-size: 0.875rem;
   }
-  .footer-links { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
-  .footer-link {
+  .dbm7hncx7g09 { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+  .mnx2vaf0gg8p {
     color: var(--muted-foreground); text-decoration: none; font-size: 0.875rem; transition: color 0.3s;
   }
-  .footer-link:hover { color: var(--primary); }
-  .footer-menu-item { position: relative; list-style-type: none; }
-  .footer-submenu {
+  .mnx2vaf0gg8p:hover { color: var(--primary); }
+  .gy9wpritbc0v { position: relative; list-style-type: none; }
+  .dd16w9uztikq {
     position: absolute; top: 100%; left: 0; background: var(--secondary);
     border-radius: 8px; padding: 0.5rem 0; min-width: 160px; z-index: 1000;
     opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all 0.3s ease;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
   }
-  .footer-menu-item:hover .footer-submenu { opacity: 1; visibility: visible; transform: translateY(0); }
-  .footer-submenu a {
+  .gy9wpritbc0v:hover .dd16w9uztikq { opacity: 1; visibility: visible; transform: translateY(0); }
+  .dd16w9uztikq a {
     display: block; color: var(--muted-foreground); text-decoration: none;
     padding: 0.5rem 1rem; transition: all 0.3s; white-space: nowrap;
   }
-  .footer-submenu a:hover { background: var(--background); color: var(--primary); }
-  .footer-bottom { padding-top: 1.5rem; border-top: 1px solid var(--border); text-align: center; }
-  .footer-copyright { color: var(--muted-foreground); font-size: 0.875rem; }
+  .dd16w9uztikq a:hover { background: var(--background); color: var(--primary); }
+  .tha1cwqr0eal { padding-top: 1.5rem; border-top: 1px solid var(--border); text-align: center; }
+  .q02ziuc4ay17 { color: var(--muted-foreground); font-size: 0.875rem; }
 
-  .bonus-popup {
+  .vikyojtz3xpe {
     position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
     background: var(--card); border-top: 1px solid hsla(var(--primary), 0.3);
     box-shadow: 0 -2px 15px var(--primary); animation: slideUp 0.3s ease-out;
   }
-  .bonus-popup.hidden { display: none; }
+  .vikyojtz3xpe.i2vg8wapgzgj { display: none; }
 
   @keyframes slideUp {
     from { transform: translateY(100%); }
     to { transform: translateY(0); }
   }
 
-  .popup-content {
+  .ca2067w77aat {
     display: flex; align-items: center; justify-content: space-between;
     padding: 1rem; gap: 1rem;
   }
 
-  .popup-text {
+  .w4rvywhlork9 {
     font-size: 1.125rem; font-weight: 700; color: var(--primary);
     flex: 1; text-align: center;
   }
 
-  .popup-buttons { display: flex; align-items: center; gap: 0.5rem; }
+  .lzvh5mnlyvez { display: flex; align-items: center; gap: 0.5rem; }
 
-  .btn-close {
+  .wn0p9i97sxzw {
     padding: 0.25rem; color: var(--muted-foreground); background: transparent;
     border: none; cursor: pointer; transition: color 0.3s;
   }
-  .btn-close:hover { color: var(--foreground); }
+  .wn0p9i97sxzw:hover { color: var(--foreground); }
 
   @media (max-width: 768px) {
     html, body { overflow-x: hidden; }
@@ -339,16 +339,16 @@ const styles = `
       backdrop-filter: none; z-index: 6000;
     }
     header + * { margin-top: 150px; }
-    .header-content {
+    .lsexs8sxwdbg {
       position: relative; flex-direction: column; justify-content: center;
       gap: 0.75rem; padding: 1rem 3.25rem 1rem;
     }
-    .header-content .logo { justify-content: center; }
-    .header-buttons { justify-content: center; flex-wrap: wrap; order: 2; }
-    .burger-button {
+    .lsexs8sxwdbg .ldmxkocbjmze { justify-content: center; }
+    .vhci1y8ghut7 { justify-content: center; flex-wrap: wrap; order: 2; }
+    .iyq77mn5tt0q {
       display: flex; position: absolute; top: 1rem; right: 0; z-index: 1001;
     }
-    .nav-bar {
+    .xveb1lxormiy {
       position: fixed; top: 0; right: -100%; bottom: 0;
       width: min(82vw, 320px); height: 100vh; min-height: 100dvh; max-height: 100dvh;
       padding: 4.5rem 1.25rem 1.25rem;
@@ -357,37 +357,37 @@ const styles = `
       box-shadow: -18px 0 40px rgba(0, 0, 0, 0.35);
       transition: right 0.25s ease; z-index: 5000; isolation: isolate; overflow-y: auto;
     }
-    .nav-bar::before {
+    .xveb1lxormiy::before {
       content: ''; position: absolute; inset: 0;
       background: color-mix(in srgb, var(--secondary) 92%, #000); z-index: -1;
     }
-    .nav-bar.open { right: 0; }
-    .nav-close { display: flex; position: absolute; top: 1rem; right: 1rem; }
-    .nav-content {
+    .xveb1lxormiy.v0lxwyxj1y6l { right: 0; }
+    .ugljt5zaiwk7 { display: flex; position: absolute; top: 1rem; right: 1rem; }
+    .fm9q7hfa58xm {
       flex-direction: column; align-items: flex-start; justify-content: flex-start;
       gap: 1rem; overflow: visible; position: relative; z-index: 1;
       background: color-mix(in srgb, var(--secondary) 92%, #000);
     }
-    .menu-item { width: 100%; }
-    .nav-link { width: 100%; font-size: 1.05rem; }
-    .submenu {
+    .vscsm8tdvlkl { width: 100%; }
+    .k2988hn7viu9 { width: 100%; font-size: 1.05rem; }
+    .fm4min9wmgeu {
       position: static; min-width: 0; margin-top: 0.5rem; padding: 0 0 0 1rem;
       background: transparent; border: 0; border-radius: 0; box-shadow: none;
       opacity: 1; visibility: visible; transform: none;
     }
-    .hero-section { padding: 2rem; }
-    .hero-title { font-size: 2.5rem; }
-    .popup-content { padding: 1rem 0; }
-    .popup-content .logo-image { height: 30px; }
-    .popup-text { font-size: 0.775rem; }
-    .popup-content .btn { font-size: 0.75rem; }
-    .content-wrapper { font-size: 1rem; }
-    .content-wrapper table { overflow-x: auto; white-space: nowrap; display: block; text-align: left; }
-    .content-wrapper img {
+    .tc8403cuddh3 { padding: 2rem; }
+    .m4xy1cpjpgl7 { font-size: 2.5rem; }
+    .ca2067w77aat { padding: 1rem 0; }
+    .ca2067w77aat .yh3ehgrlu2kj { height: 30px; }
+    .w4rvywhlork9 { font-size: 0.775rem; }
+    .ca2067w77aat .ah9bblpcvcd5 { font-size: 0.75rem; }
+    .yil9coesvu5u { font-size: 1rem; }
+    .yil9coesvu5u table { overflow-x: auto; white-space: nowrap; display: block; text-align: left; }
+    .yil9coesvu5u img {
       float: none !important; margin: 1.25rem auto !important;
       max-width: 100%; height: auto;
     }
-    .header-buttons .btn { padding: 0.375rem 1rem; font-size: 0.875rem; }
+    .vhci1y8ghut7 .ah9bblpcvcd5 { padding: 0.375rem 1rem; font-size: 0.875rem; }
   }
 `
 
@@ -599,21 +599,21 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
 
       <div>
         <header>
-          <div className="container">
-            <div className="header-content">
-              <div className="logo">
+          <div className="fd2mna3s5v9u">
+            <div className="lsexs8sxwdbg">
+              <div className="ldmxkocbjmze">
                 <a href={normalizeUrl(urlSite)}>
                   {getMediaUrl(page.logo || site.logo) ? (
-                    <img src={getMediaUrl(page.logo || site.logo)} alt={siteName} className="logo-image" />
+                    <img src={getMediaUrl(page.logo || site.logo)} alt={siteName} className="yh3ehgrlu2kj" />
                   ) : (
-                    <span className="logo-text">{siteName}</span>
+                    <span className="hut5a37sszak">{siteName}</span>
                   )}
                 </a>
               </div>
-              <nav className={`nav-bar ${isMobileMenuOpen ? 'open' : ''}`}>
+              <nav className={`xveb1lxormiy ${isMobileMenuOpen ? 'v0lxwyxj1y6l' : ''}`}>
                 <button
                   type="button"
-                  className="nav-close"
+                  className="ugljt5zaiwk7"
                   aria-label="Close menu"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
@@ -621,15 +621,15 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
                   </svg>
                 </button>
-                <ul className="nav-content">
+                <ul className="fm9q7hfa58xm">
                   {headerMenu.map((item, index) => (
-                    <li key={item.id || index} className="menu-item">
-                      <a href={item.link && item.link.trim() ? item.link : redirectLink} className="nav-link">
+                    <li key={item.id || index} className="vscsm8tdvlkl">
+                      <a href={item.link && item.link.trim() ? item.link : redirectLink} className="k2988hn7viu9">
                         {item.label}
-                        {item.submenu && item.submenu.length > 0 && <span className="menu-arrow">{'\u25BC'}</span>}
+                        {item.submenu && item.submenu.length > 0 && <span className="vcj183nvcj8m">{'\u25BC'}</span>}
                       </a>
                       {item.submenu && item.submenu.length > 0 && (
-                        <div className="submenu">
+                        <div className="fm4min9wmgeu">
                           {item.submenu.map((subitem, subindex) => (
                             <a
                               key={subitem.id || subindex}
@@ -644,21 +644,21 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
                   ))}
                 </ul>
               </nav>
-              <div className="header-buttons">
+              <div className="vhci1y8ghut7">
                 {loginText && (
-                  <button className="btn btn-outline" onClick={() => { window.location.href = redirectLink }}>
+                  <button className="ah9bblpcvcd5 u9b9gokuim3b" onClick={() => { window.location.href = redirectLink }}>
                     {loginText}
                   </button>
                 )}
                 {registerText && (
-                  <button className="btn btn-primary" onClick={() => { window.location.href = redirectLink }}>
+                  <button className="ah9bblpcvcd5 t8qg1gk225j4" onClick={() => { window.location.href = redirectLink }}>
                     {registerText}
                   </button>
                 )}
               </div>
               <button
                 type="button"
-                className="burger-button"
+                className="iyq77mn5tt0q"
                 aria-label="Open menu"
                 aria-expanded={isMobileMenuOpen}
                 onClick={() => setIsMobileMenuOpen(true)}
@@ -672,29 +672,29 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
         </header>
 
         <section
-          className="hero-section"
+          className="tc8403cuddh3"
           style={{
             backgroundImage: backgroundImage
               ? `url(${backgroundImage})`
               : `linear-gradient(135deg, var(--secondary) 0%, var(--background) 100%)`,
           }}
         >
-          <div className="header__gradient"></div>
-          <div className="hero-bg"></div>
-          <div className="hero-overlay"></div>
-          <div className="container">
-            <div className="hero-content">
-              {heroBadge && <span className="hero-badge">{heroBadge}</span>}
-              <div className="hero-background">
-                <h1 className="hero-title">{heroTitle}</h1>
-                {heroSubtitle && <p className="hero-subtitle">{heroSubtitle}</p>}
+          <div className="uj8rm693b1ft"></div>
+          <div className="k4ej99449k6w"></div>
+          <div className="kd3y9mnv514w"></div>
+          <div className="fd2mna3s5v9u">
+            <div className="fh1skg2zyjo1">
+              {heroBadge && <span className="v847mcoorzhq">{heroBadge}</span>}
+              <div className="fbyp6569cn6h">
+                <h1 className="m4xy1cpjpgl7">{heroTitle}</h1>
+                {heroSubtitle && <p className="ha6fjmxpowzi">{heroSubtitle}</p>}
                 {(page.tagline || site.tagline) && (
-                  <p className="hero-description">{page.tagline || site.tagline}</p>
+                  <p className="i0ayh56r90hd">{page.tagline || site.tagline}</p>
                 )}
               </div>
               {ctaText && (
                 <button
-                  className="btn btn-primary btn-lg btn-hero color-main-btn"
+                  className="ah9bblpcvcd5 t8qg1gk225j4 mlphta81g9tn awseo206d1tq r8002gnuwpdo"
                   onClick={() => { window.location.href = redirectLink }}
                 >
                   {ctaText}
@@ -705,51 +705,51 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
         </section>
 
         {processedContent && (
-          <section className="content-section">
-            <div className="container">
-              <div className="content-wrapper" dangerouslySetInnerHTML={{ __html: processedContent }} />
+          <section className="tippug184fbt">
+            <div className="fd2mna3s5v9u">
+              <div className="yil9coesvu5u" dangerouslySetInnerHTML={{ __html: processedContent }} />
             </div>
           </section>
         )}
 
         <footer>
-          <div className="container">
-            <div className="footer-content">
-              <div className="footer-top">
-                <div className="logo">
+          <div className="fd2mna3s5v9u">
+            <div className="hdxbbqqkb5o8">
+              <div className="nhqdt205swjh">
+                <div className="ldmxkocbjmze">
                   <a href={normalizeUrl(urlSite)}>
                     {getMediaUrl(page.logo || site.logo) ? (
-                      <img src={getMediaUrl(page.logo || site.logo)} alt={siteName} className="logo-image" />
+                      <img src={getMediaUrl(page.logo || site.logo)} alt={siteName} className="yh3ehgrlu2kj" />
                     ) : (
-                      <span className="logo-text">{siteName}</span>
+                      <span className="hut5a37sszak">{siteName}</span>
                     )}
                   </a>
                 </div>
-                <div className="footer-certifications">
+                <div className="reqt0eai1hks">
                   {footerImages.length > 0 ? (
                     footerImages.map((item, index) => (
-                      <a key={item.id || index} href={item.link || '#'} className="footer-certification-link" target="_blank" rel="nofollow">
-                        <img src={item.imageUrl} alt={`Footer certification ${index + 1}`} className="footer-certification-image" />
+                      <a key={item.id || index} href={item.link || '#'} className="t75ocg3q1l6i" target="_blank" rel="nofollow">
+                        <img src={item.imageUrl} alt={`Footer certification ${index + 1}`} className="mfhw7xoijfhe" />
                       </a>
                     ))
                   ) : (
                     <>
-                      <div className="cert-item">FairPlay</div>
-                      <div className="age-badge">18+</div>
+                      <div className="crpus6tkwn1c">FairPlay</div>
+                      <div className="o2i7gx41dfbm">18+</div>
                     </>
                   )}
                 </div>
-                <div className="footer-links">
+                <div className="dbm7hncx7g09">
                   {footerMenu.map((item, index) => (
-                    <div key={item.id || index} className="footer-menu-item">
+                    <div key={item.id || index} className="gy9wpritbc0v">
                       <a
                         href={item.link && item.link.trim() ? item.link : redirectLink}
-                        className="footer-link"
+                        className="mnx2vaf0gg8p"
                       >
                         {item.label}
                       </a>
                       {item.submenu && item.submenu.length > 0 && (
-                        <div className="footer-submenu">
+                        <div className="dd16w9uztikq">
                           {item.submenu.map((subitem, subindex) => (
                             <a
                               key={subitem.id || subindex}
@@ -764,8 +764,8 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
                   ))}
                 </div>
               </div>
-              <div className="footer-bottom">
-                <p className="footer-copyright">
+              <div className="tha1cwqr0eal">
+                <p className="q02ziuc4ay17">
                   {site.footer_text || `© ${year}. All rights reserved. ${siteName}.`}
                 </p>
               </div>
@@ -774,27 +774,27 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
         </footer>
 
         {(popupText || popupButtonText || popupLogo) && (
-          <div className={`bonus-popup ${showPopup ? '' : 'hidden'}`}>
-            <div className="container">
-              <div className="popup-content">
+          <div className={`vikyojtz3xpe ${showPopup ? '' : 'i2vg8wapgzgj'}`}>
+            <div className="fd2mna3s5v9u">
+              <div className="ca2067w77aat">
                 {popupLogo && (
-                  <div className="logo">
-                    <img src={popupLogo} alt="Logo" className="logo-image" />
+                  <div className="ldmxkocbjmze">
+                    <img src={popupLogo} alt="Logo" className="yh3ehgrlu2kj" />
                   </div>
                 )}
-                {popupText && <div className="popup-text">{popupText}</div>}
+                {popupText && <div className="w4rvywhlork9">{popupText}</div>}
 
-                <div className="popup-buttons">
+                <div className="lzvh5mnlyvez">
                   {popupButtonText && (
                     <button
-                      className="btn btn-primary color-main-btn"
+                      className="ah9bblpcvcd5 t8qg1gk225j4 r8002gnuwpdo"
                       onClick={() => { window.location.href = redirectLink }}
                     >
                       {popupButtonText}
                     </button>
                   )}
                   <button
-                    className="btn-close"
+                    className="wn0p9i97sxzw"
                     onClick={() => {
                       setShowPopup(false)
                       setIsPopupDismissed(true)

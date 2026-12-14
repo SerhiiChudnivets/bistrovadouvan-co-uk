@@ -121,6 +121,7 @@
   },
   "seo_description": "Discover the best casinos not on the GamStop scheme. Compare bonuses, withdrawal speed, and legality. Reviewed & ranked for UK players in 2026.",
   "redirect_site": null,
+  "class_salt": "9c7a782e8e79e7cde06010c1af732284",
   "hero_title": "Best Non GamStop Casinos UK 2026",
   "hero_subtitle": null,
   "hero_badge": null,
@@ -275,8 +276,8 @@
     }
   ],
   "url": "bistrovadouvan.co.uk",
-  "_generated_at": "2026-12-14T14:36:18.379Z",
+  "_generated_at": "2026-12-14T15:28:21.387Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-14T14:36:19.248Z",
-  "_deploy_trigger": "1h4wrr"
+  "_last_deploy": "2026-12-14T15:28:22.298Z",
+  "_deploy_trigger": "ont5p"
 }

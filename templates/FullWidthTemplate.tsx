@@ -52,14 +52,14 @@ interface SiteData {
 }
 
 const styles = `
-  .fullwidth-template {
+  .dghudlzla1ok {
     font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
     background: #0a0a0a;
     color: #fff;
     min-height: 100vh;
   }
 
-  .fullwidth-header {
+  .n7j8umj8b061 {
     position: fixed;
     top: 0;
     left: 0;
@@ -73,20 +73,20 @@ const styles = `
     backdrop-filter: blur(20px);
   }
 
-  .fullwidth-logo {
+  .x4u0kwb380y0 {
     font-size: 1.25rem;
     font-weight: 700;
     color: #fff;
     text-decoration: none;
   }
 
-  .fullwidth-nav {
+  .bmuwgxg8u6cd {
     display: flex;
     gap: 2.5rem;
     align-items: center;
   }
 
-  .fullwidth-nav a {
+  .bmuwgxg8u6cd a {
     color: rgba(255,255,255,0.7);
     text-decoration: none;
     font-size: 0.9rem;
@@ -94,11 +94,11 @@ const styles = `
     transition: color 0.3s;
   }
 
-  .fullwidth-nav a:hover {
+  .bmuwgxg8u6cd a:hover {
     color: #fff;
   }
 
-  .fullwidth-hero {
+  .rqdg2kyl6j1v {
     min-height: 100vh;
     display: flex;
     align-items: center;
@@ -106,26 +106,26 @@ const styles = `
     overflow: hidden;
   }
 
-  .fullwidth-hero-bg {
+  .re43t7yuw1le {
     position: absolute;
     inset: 0;
     background-size: cover;
     background-position: center;
   }
 
-  .fullwidth-hero-overlay {
+  .umbfzmqgwxh2 {
     position: absolute;
     inset: 0;
     background: linear-gradient(90deg, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.7) 50%, rgba(10,10,10,0.3) 100%);
   }
 
-  .fullwidth-hero-content {
+  .vkj2w5526s6s {
     position: relative;
     padding: 0 3rem;
     max-width: 50%;
   }
 
-  .fullwidth-badge {
+  .k0tskl3xdb13 {
     display: inline-block;
     background: linear-gradient(135deg, #ff6b6b, #ff8e53);
     color: #fff;
@@ -138,7 +138,7 @@ const styles = `
     margin-bottom: 1.5rem;
   }
 
-  .fullwidth-hero h1 {
+  .rqdg2kyl6j1v h1 {
     font-size: 4.5rem;
     font-weight: 700;
     line-height: 1.05;
@@ -146,7 +146,7 @@ const styles = `
     letter-spacing: -0.03em;
   }
 
-  .fullwidth-hero p {
+  .rqdg2kyl6j1v p {
     font-size: 1.25rem;
     color: rgba(255,255,255,0.7);
     line-height: 1.7;
@@ -154,7 +154,7 @@ const styles = `
     max-width: 500px;
   }
 
-  .fullwidth-btn {
+  .hc34xbc3mxmb {
     display: inline-block;
     background: #fff;
     color: #0a0a0a;
@@ -165,40 +165,40 @@ const styles = `
     transition: transform 0.3s, box-shadow 0.3s;
   }
 
-  .fullwidth-btn:hover {
+  .hc34xbc3mxmb:hover {
     transform: translateY(-2px);
     box-shadow: 0 10px 30px rgba(255,255,255,0.2);
   }
 
-  .fullwidth-btn-outline {
+  .kc2i7j8o979b {
     background: transparent;
     border: 1px solid rgba(255,255,255,0.3);
     color: #fff;
     margin-left: 1rem;
   }
 
-  .fullwidth-btn-outline:hover {
+  .kc2i7j8o979b:hover {
     background: rgba(255,255,255,0.1);
     box-shadow: none;
   }
 
-  .fullwidth-section {
+  .ftc1oiwiu1p2 {
     min-height: 100vh;
     display: flex;
     position: relative;
   }
 
-  .fullwidth-section:nth-child(even) {
+  .ftc1oiwiu1p2:nth-child(even) {
     flex-direction: row-reverse;
   }
 
-  .fullwidth-section-image {
+  .hi7x0dd992p2 {
     width: 50%;
     background-size: cover;
     background-position: center;
   }
 
-  .fullwidth-section-content {
+  .xg566rq159hl {
     width: 50%;
     display: flex;
     flex-direction: column;
@@ -207,120 +207,120 @@ const styles = `
     background: #0a0a0a;
   }
 
-  .fullwidth-section:nth-child(even) .fullwidth-section-content {
+  .ftc1oiwiu1p2:nth-child(even) .xg566rq159hl {
     background: #111;
   }
 
-  .fullwidth-section h2 {
+  .ftc1oiwiu1p2 h2 {
     font-size: 3rem;
     font-weight: 700;
     margin-bottom: 1.5rem;
     letter-spacing: -0.02em;
   }
 
-  .fullwidth-section-text {
+  .io4192mqai79 {
     font-size: 1.125rem;
     color: rgba(255,255,255,0.7);
     line-height: 1.8;
   }
 
-  .fullwidth-section .fullwidth-btn {
+  .ftc1oiwiu1p2 .hc34xbc3mxmb {
     margin-top: 2.5rem;
     align-self: flex-start;
   }
 
-  .fullwidth-content-section {
+  .ed7cb9kuhjvv {
     padding: 6rem 3rem;
     max-width: 900px;
     margin: 0 auto;
   }
 
-  .fullwidth-content-section h2 {
+  .ed7cb9kuhjvv h2 {
     font-size: 2rem;
     margin-bottom: 1.5rem;
   }
 
-  .fullwidth-content {
+  .jq7lnjuq3hee {
     font-size: 1.125rem;
     line-height: 1.9;
     color: rgba(255,255,255,0.8);
   }
 
-  .fullwidth-content h2, .fullwidth-content h3 {
+  .jq7lnjuq3hee h2, .jq7lnjuq3hee h3 {
     color: #fff;
     margin: 2.5rem 0 1rem;
   }
 
-  .fullwidth-content p {
+  .jq7lnjuq3hee p {
     margin-bottom: 1.5rem;
   }
 
-  .fullwidth-content a {
+  .jq7lnjuq3hee a {
     color: #ff8e53;
   }
 
-  .fullwidth-footer {
+  .ewlbh4i3ovk9 {
     background: #050505;
     padding: 4rem 3rem;
     text-align: center;
   }
 
-  .fullwidth-footer-text {
+  .qiay49xc1ceg {
     color: rgba(255,255,255,0.4);
     font-size: 0.875rem;
   }
 
-  .fullwidth-faq {
+  .d84uat8bmh8r {
     padding: 6rem 3rem;
     background: #111;
   }
 
-  .fullwidth-faq-inner {
+  .t494ez6f75t7 {
     max-width: 900px;
     margin: 0 auto;
   }
 
-  .fullwidth-faq h2 {
+  .d84uat8bmh8r h2 {
     font-size: 2.5rem;
     font-weight: 700;
     margin-bottom: 3rem;
     text-align: center;
   }
 
-  .fullwidth-faq-item {
+  .qvfogfojftld {
     background: #1a1a1a;
     border: 1px solid #222;
     padding: 1.5rem 2rem;
     margin-bottom: 1rem;
   }
 
-  .fullwidth-faq-question {
+  .ibpc0rexmr00 {
     font-size: 1.125rem;
     font-weight: 600;
     color: #fff;
     margin-bottom: 0.75rem;
   }
 
-  .fullwidth-faq-answer {
+  .s0xyjwb2f2o4 {
     color: rgba(255,255,255,0.6);
     line-height: 1.7;
   }
 
   @media (max-width: 1024px) {
-    .fullwidth-hero h1 { font-size: 3rem; }
-    .fullwidth-hero-content { max-width: 70%; }
-    .fullwidth-section { flex-direction: column !important; min-height: auto; }
-    .fullwidth-section-image { width: 100%; height: 50vh; }
-    .fullwidth-section-content { width: 100%; padding: 3rem 2rem; }
-    .fullwidth-section h2 { font-size: 2rem; }
+    .rqdg2kyl6j1v h1 { font-size: 3rem; }
+    .vkj2w5526s6s { max-width: 70%; }
+    .ftc1oiwiu1p2 { flex-direction: column !important; min-height: auto; }
+    .hi7x0dd992p2 { width: 100%; height: 50vh; }
+    .xg566rq159hl { width: 100%; padding: 3rem 2rem; }
+    .ftc1oiwiu1p2 h2 { font-size: 2rem; }
   }
 
   @media (max-width: 768px) {
-    .fullwidth-hero h1 { font-size: 2.25rem; }
-    .fullwidth-hero-content { max-width: 100%; padding: 0 1.5rem; }
-    .fullwidth-nav { display: none; }
-    .fullwidth-header { padding: 1rem 1.5rem; }
-    .fullwidth-btn-outline { margin-left: 0; margin-top: 1rem; display: block; }
+    .rqdg2kyl6j1v h1 { font-size: 2.25rem; }
+    .vkj2w5526s6s { max-width: 100%; padding: 0 1.5rem; }
+    .bmuwgxg8u6cd { display: none; }
+    .n7j8umj8b061 { padding: 1rem 1.5rem; }
+    .kc2i7j8o979b { margin-left: 0; margin-top: 1rem; display: block; }
   }
 `
 
@@ -328,85 +328,85 @@ export default function FullWidthTemplate({ page, site }: { page: PageData; site
   const siteName = site.site_name || site.name
 
   return (
-    <div className="fullwidth-template">
+    <div className="dghudlzla1ok">
       <style dangerouslySetInnerHTML={{ __html: styles }} />
 
-      <header className="fullwidth-header">
-        <a href="/" className="fullwidth-logo">
+      <header className="n7j8umj8b061">
+        <a href="/" className="x4u0kwb380y0">
           {site.logo?.url ? <img src={site.logo.url} alt={siteName} style={{height: '36px'}} /> : siteName}
         </a>
-        <nav className="fullwidth-nav">
+        <nav className="bmuwgxg8u6cd">
           <a href="/">Home</a>
           {site.pages?.map((p, i) => (
             <a key={i} href={`/${p.slug}`}>{p.title}</a>
           ))}
           {site.redirect_link && (
-            <a href={site.redirect_link} className="fullwidth-btn" style={{padding: '0.6rem 1.5rem', fontSize: '0.85rem'}}>
+            <a href={site.redirect_link} className="hc34xbc3mxmb" style={{padding: '0.6rem 1.5rem', fontSize: '0.85rem'}}>
               {site.register_text || 'Sign Up'}
             </a>
           )}
         </nav>
       </header>
 
-      <section className="fullwidth-hero">
+      <section className="rqdg2kyl6j1v">
         {page.hero_image?.url && (
-          <div className="fullwidth-hero-bg" style={{ backgroundImage: `url(${page.hero_image.url})` }} />
+          <div className="re43t7yuw1le" style={{ backgroundImage: `url(${page.hero_image.url})` }} />
         )}
-        <div className="fullwidth-hero-overlay" />
-        <div className="fullwidth-hero-content">
-          {page.hero_badge && <span className="fullwidth-badge">{page.hero_badge}</span>}
+        <div className="umbfzmqgwxh2" />
+        <div className="vkj2w5526s6s">
+          {page.hero_badge && <span className="k0tskl3xdb13">{page.hero_badge}</span>}
           <h1>{page.hero_title || page.title}</h1>
           {page.hero_subtitle && <p>{page.hero_subtitle}</p>}
           <div>
             {page.cta_text && page.cta_link && (
-              <a href={page.cta_link} className="fullwidth-btn">{page.cta_text}</a>
+              <a href={page.cta_link} className="hc34xbc3mxmb">{page.cta_text}</a>
             )}
             {site.login_text && site.redirect_link && (
-              <a href={site.redirect_link} className="fullwidth-btn fullwidth-btn-outline">{site.login_text}</a>
+              <a href={site.redirect_link} className="hc34xbc3mxmb kc2i7j8o979b">{site.login_text}</a>
             )}
           </div>
         </div>
       </section>
 
       {page.content && (
-        <div className="fullwidth-content-section">
-          <div className="fullwidth-content" dangerouslySetInnerHTML={{ __html: page.content }} />
+        <div className="ed7cb9kuhjvv">
+          <div className="jq7lnjuq3hee" dangerouslySetInnerHTML={{ __html: page.content }} />
         </div>
       )}
 
       {page.sections?.map((section, index) => (
-        <section key={section.id || index} className="fullwidth-section">
+        <section key={section.id || index} className="ftc1oiwiu1p2">
           {section.image?.url ? (
-            <div className="fullwidth-section-image" style={{ backgroundImage: `url(${section.image.url})` }} />
+            <div className="hi7x0dd992p2" style={{ backgroundImage: `url(${section.image.url})` }} />
           ) : (
-            <div className="fullwidth-section-image" style={{ background: 'linear-gradient(135deg, #1a1a2e 0%, #16213e 100%)' }} />
+            <div className="hi7x0dd992p2" style={{ background: 'linear-gradient(135deg, #1a1a2e 0%, #16213e 100%)' }} />
           )}
-          <div className="fullwidth-section-content">
+          <div className="xg566rq159hl">
             {section.heading && <h2>{section.heading}</h2>}
-            {section.text && <div className="fullwidth-section-text" dangerouslySetInnerHTML={{ __html: section.text }} />}
+            {section.text && <div className="io4192mqai79" dangerouslySetInnerHTML={{ __html: section.text }} />}
             {section.cta_text && section.cta_link && (
-              <a href={section.cta_link} className="fullwidth-btn">{section.cta_text}</a>
+              <a href={section.cta_link} className="hc34xbc3mxmb">{section.cta_text}</a>
             )}
           </div>
         </section>
       ))}
 
       {page.FAQ && page.FAQ.length > 0 && (
-        <section className="fullwidth-faq">
-          <div className="fullwidth-faq-inner">
+        <section className="d84uat8bmh8r">
+          <div className="t494ez6f75t7">
             {page.faq_title && <h2>{page.faq_title}</h2>}
             {page.FAQ.map((item, index) => (
-              <div key={item.id || index} className="fullwidth-faq-item">
-                <div className="fullwidth-faq-question">{item.question}</div>
-                <div className="fullwidth-faq-answer">{item.answer}</div>
+              <div key={item.id || index} className="qvfogfojftld">
+                <div className="ibpc0rexmr00">{item.question}</div>
+                <div className="s0xyjwb2f2o4">{item.answer}</div>
               </div>
             ))}
           </div>
         </section>
       )}
 
-      <footer className="fullwidth-footer">
-        <p className="fullwidth-footer-text">
+      <footer className="ewlbh4i3ovk9">
+        <p className="qiay49xc1ceg">
           {site.footer_text || `© ${new Date().getFullYear()} ${siteName}. All rights reserved.`}
         </p>
       </footer>
